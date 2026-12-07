@@ -10,7 +10,7 @@ An entry for make.fun's "One Line, One Excuse" bounty ($2): one funny sentence, 
 
 > We are delaying the game again because the final boss has read the ending and refuses to lose, and frankly, after seeing it, neither would we.
 
-139 characters, one sentence, in the voice of a studio statement quietly falling apart — a fresh excuse (no "more polish", no "difficult year"), specific and pushed one absurd step further: the boss himself has vetoed the ending.
+142 characters, one sentence, in the voice of a studio statement quietly falling apart — a fresh excuse (no "more polish", no "difficult year"), specific and pushed one absurd step further: the boss himself has vetoed the ending.
 
 ## Run it
 
